@@ -1,0 +1,4 @@
+{"timestamp": "2026-04-23T12:24:32.652808", "action": "DOMAIN_DELETED", "domain": "example.kz", "user_email": "owner@example.com", "details": {}}
+{"timestamp": "2026-04-23T12:24:35.657455", "action": "DOMAIN_REGISTERED", "domain": "example.kz", "user_email": "owner@example.com", "details": {}}
+{"timestamp": "2026-04-23T12:24:45.721689", "action": "DOMAIN_DNS_UPDATED", "domain": "example.kz", "user_email": "owner@example.com", "details": {"old_dns": ["8.8.8.8", "8.8.4.4"], "new_dns": ["1.1.1.1", "1.0.0.1"]}}
+{"timestamp": "2026-04-23T12:31:43.130948", "action": "DOMAIN_REGISTERED", "domain": "example.kz", "user_email": "owner@example.com", "details": {}}
